@@ -14,6 +14,7 @@ Welcome to the CMPUT404-project wiki!
 6.Profile page: personal information/ friends list/ send or approve friend request/ 
 
 Requirement that are not implemented: 
+
 As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends.
 
 As an author, I want to pull in my github activity to my “stream”
